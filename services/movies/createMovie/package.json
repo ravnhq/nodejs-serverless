@@ -15,8 +15,8 @@
   },
   "dependencies": {
     "@sindresorhus/is": "^4.2.0",
-    "aws-sdk": "^2.983.0",
-    "nanoid": "^3.1.25",
+    "aws-sdk": "^2.1693.0",
+    "nanoid": "^3.3.8",
     "pg": "^8.7.1"
   }
 }
